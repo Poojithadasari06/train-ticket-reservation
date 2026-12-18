@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout source code
-        uses: actions/Checkout@v4
+        uses: actions/Checkout@v5
       - name: Set up java
         uses: actions/setup-java@v4
         with:
