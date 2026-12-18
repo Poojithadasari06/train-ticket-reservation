@@ -1,21 +1,21 @@
 name: Multi-environment deployment using CI-CD pipeline
 on:
-push:
-branches: -main
-workfolw_dispatch:
-
+  push:
+    branches: -main
+  workflow_dispatch:
+  
 jobs:
-build:
-name: Build java application
-runs-on: ubuntu-latest
-steps:
--name: Checkout source code
-uses: actions/Checkout@v4
--name: Set up java
-uses: actions/setup-java@v4
-with:
-distribution: termurin
-java-version: '17'
-cache: maven
--name: Build application
-run: mvn clean package
+  build:
+    name: Build java application
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout source code
+        uses: actions/Checkout@v4
+      - name: Set up java
+        uses: actions/setup-java@v4
+        with:
+          distribution: termurin
+          java-version: '17'
+          cache: maven
+      - name: Build application
+        run: mvn clean package
