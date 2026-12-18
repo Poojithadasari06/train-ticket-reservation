@@ -12,7 +12,7 @@ jobs:
       - name: Checkout source code
         uses: actions/Checkout@v5
       - name: Set up java
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           distribution: termurin
           java-version: '17'
